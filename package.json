@@ -1,0 +1,25 @@
+{
+  "name": "autoresearch-content",
+  "version": "0.1.0",
+  "description": "AI audience simulator that A/B tests your posts with synthetic personas",
+  "type": "module",
+  "bin": {
+    "autoresearch-content": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
